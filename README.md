@@ -5,7 +5,7 @@ Entrega a la app móvil el catálogo de **convenios/servicios** con su porcentaj
 
 Hecho en **Kotlin + Ktor 3** (Netty, kotlinx.serialization). Solo expone endpoints **GET**.
 
-App móvil que lo consume: https://github.com/rcornejoc23/Parcial2_AplicacionesMoviles
+App móvil que lo consume: https://github.com/rcornejoc23/Parcial3_AplicacionesMoviles
 
 ## Integrantes
 
